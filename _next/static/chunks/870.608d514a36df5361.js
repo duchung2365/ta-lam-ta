@@ -46,7 +46,7 @@
           float alpha = min( 1.0, sqrt( pow4( rough ) + pow2( down.w / d * 0.5 ) ) );
           light += e * F_Schlick( vec3( 0.04 ), 1.0, saturate( dot( v, h ) ) ) * V_GGX_SmithCorrelated( alpha, nl, nv ) * D_GGX( alpha, saturate( dot( n, h ) ) );
         }
-        light *= vec3( 1.0, 0.95, 0.77 ) * vColor.a;
+        light *= vec3( 1.0, 0.95, 0.77 ) * vColor.a * ${d?"1.0":"1.5"};
         ${d?`vec4 at = mirrorMatrix * vec4( vRoom, 1.0 );
         vec2 uv = at.xy / at.w + n.xz * 0.15;
         vec3 seen = vec3( 0.0 );
