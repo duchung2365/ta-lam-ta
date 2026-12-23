@@ -1,4 +1,4 @@
-:HL["/ta-lam-ta/_next/static/css/66b4ea9465c2b1dc.css","style"]
+:HL["/ta-lam-ta/_next/static/css/4b51716d87906f5e.css","style"]
 :HL["/ta-lam-ta/stages/1-1.webp","image"]
 :HL["/ta-lam-ta/stages/1-2.webp","image"]
 :HL["/ta-lam-ta/stages/1-3.webp","image"]
@@ -29,4 +29,4 @@
 :HL["/ta-lam-ta/stages/5-4.webp","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"chang","h":96,"c":"$Q2"}]]
-0:{"b":"YylqNnrUYP3DJiuZr_lm2","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"QAIqs5bz2TrI-I-polnCJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

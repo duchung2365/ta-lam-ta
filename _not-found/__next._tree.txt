@@ -1,4 +1,4 @@
-:HL["/ta-lam-ta/_next/static/css/66b4ea9465c2b1dc.css","style"]
+:HL["/ta-lam-ta/_next/static/css/4b51716d87906f5e.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"YylqNnrUYP3DJiuZr_lm2","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"QAIqs5bz2TrI-I-polnCJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
