@@ -1,4 +1,4 @@
-:HL["/ta-lam-ta/_next/static/css/40413f068db07244.css","style"]
+:HL["/ta-lam-ta/_next/static/css/60acac0ce12a4a18.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"khong-gian","h":96,"c":"$Q2"}]]
-0:{"b":"tXAjcupXRbYq81d_9HgLV","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"WkO-MgNvZqUCLOYFZx6_D","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
